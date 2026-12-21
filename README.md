@@ -22,10 +22,10 @@ I build practical digital products across web applications, SaaS, and AI-enabled
 ## Selected Work
 - **BENITO Portfolio** — [Live personal website](https://benitobenjaminofficialwebsite.netlify.app/)  
   Personal portfolio website presenting my professional background and work.
+- **Crypto Learning Platform** — [Live website](https://crypto-learning-platform.netlify.app/) · [Private source repository](https://github.com/T3274/CRYPTO-LEARNING-PLATFORM-WESITE.)  
+  A responsive cryptocurrency education and market-discovery frontend with market-pair discovery, reference FX conversion, learning content, FAQs and risk disclosures. Real-money trading and customer payment flows are not currently enabled.
 - **TokenMint** — [Source code](https://github.com/T3274/tokenmint) · [Live product](https://tokenmint.io)  
   Blockchain application focused on creating and deploying ERC-20/ERC-223 tokens on Ethereum.
-- **Crypto Learning Platform** — [Source code](https://github.com/T3274/CRYPTO-LEARNING-PLATFORM-WESITE.)  
-  Web learning project with course, community, news, enrolment, and account-related pages.
 - **ITO Calisthenics** — Private development repository; public source access is not currently available.
 - **OMNIBUILD AI** — Private product initiative; public source access is not currently available.
 
@@ -38,6 +38,7 @@ I build practical digital products across web applications, SaaS, and AI-enabled
 ## Connect
 - GitHub: [@T3274](https://github.com/T3274)
 - Personal portfolio: [benitobenjaminofficialwebsite.netlify.app](https://benitobenjaminofficialwebsite.netlify.app/)
+- Crypto Learning Platform: [https://crypto-learning-platform.netlify.app/](https://crypto-learning-platform.netlify.app/)
 - Email: [benity007@gmail.com](mailto:benity007@gmail.com)
 - Product: [TokenMint](https://tokenmint.io)
 
